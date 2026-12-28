@@ -5,8 +5,10 @@ issueTrackerURL="https://github.com/KatalystCode/Raze-and-Regrow/issues"
 
 [[mods]]
 modId="razeandregrow"
-version="0.5.0"
+version="1.0.0"
 displayName="Raze & Regrow"
+logoFile="razeandregrow_logo.png"
+logoBlur=false
 displayURL="https://github.com/KatalystCode/Raze-and-Regrow"
 authors="KatalystCode, made with Claude"
 description='''

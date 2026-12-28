@@ -1,3 +1,5 @@
+<img src="logo.png" width="160" alt="Raze & Regrow logo">
+
 # Raze & Regrow
 
 Let mobs be destructive again. Whatever they break or blow up grows back on its own after a while, block by block, just as it was.
@@ -26,7 +28,7 @@ For **Minecraft 1.20.1** with **Forge 47** or newer.
 
 ## Tested with
 
-Skarrier Mobs, Saint's Dragons, Enhanced Hordes with Enhanced Hordes Tweaks. Most other mods should work too, they just haven't been tested. If a mob's damage doesn't come back, please [report it](../../issues).
+Minecraft's own creepers, ghasts, withers, ravagers, zombies, endermen and the ender dragon; Skarrier Mobs, Saint's Dragons, Enhanced Hordes with Enhanced Hordes Tweaks. Most other mods should work too, they just haven't been tested. If a mob's damage doesn't come back, please [report it](../../issues).
 
 ## Good to know
 
@@ -45,4 +47,4 @@ Nothing is needed for ordinary mobs. `RazeApi` can break blocks that grow back, 
 
 ## License
 
-[Mozilla Public License 2.0](LICENSE). By KatalystCode, made with Claude (Anthropic's AI).
+[Mozilla Public License 2.0](LICENSE). By KatalystCode, made with Claude (Anthropic's AI). The logo is AI-generated.

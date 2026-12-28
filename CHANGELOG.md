@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.0
+- First public release. Logo in the mod list.
+
 ## 0.5.0
 - Nature heals by itself now: by default grass blocks come back as dirt, and grass, tall grass and flowers don't come back. All four can be switched on under `plants` in the settings. A settings file from an older version keeps its old values.
 
