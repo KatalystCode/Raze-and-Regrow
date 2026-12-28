@@ -1,0 +1,5 @@
+{
+  "gamerule.regrowMobDamage": "Regrow what mobs break",
+  "gamerule.regrowMobDamage.description": "Blocks broken or blown up by mobs grow back after a while. When off, new damage stays; what is already waiting still grows back.",
+  "razeandregrow.repairs": "Repairs"
+}

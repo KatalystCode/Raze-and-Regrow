@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MPL-2.0"
+issueTrackerURL="https://github.com/KatalystCode/Raze-and-Regrow/issues"
+
+[[mods]]
+modId="razeandregrow"
+version="0.4.1"
+displayName="Raze & Regrow"
+displayURL="https://github.com/KatalystCode/Raze-and-Regrow"
+authors="KatalystCode, made with Claude"
+description='''
+Let mobs be destructive again. Whatever they break or blow up grows back on its own after a while, block by block, just as it was. Choose which mobs and explosions regrow, how long it takes and how it looks. Works with modded mobs too.
+'''
+
+[[dependencies.razeandregrow]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.razeandregrow]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.razeandregrow]]
+modId="enhanced_hordes_tweaks"
+mandatory=false
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.razeandregrow]]
+modId="homesteadmarket"
+mandatory=false
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
