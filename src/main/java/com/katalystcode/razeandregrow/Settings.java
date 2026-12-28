@@ -31,11 +31,11 @@ public final class Settings {
         TNT_OTHER = b.comment("TNT lit by redstone, a dispenser, fire or lava. TNT set off by a mob follows that mob's switch.").define("tntLitByAnythingElse", false);
         OTHER_BLASTS = b.comment("All other explosions without a mob behind them: beds in the Nether, end crystals, machines.").define("otherExplosions", false);
         NEVER_REGROWS = b.comment("Blocks that stay broken, on top of the block tag razeandregrow:never_regrows. * stands for anything, e.g. \"somemod:*\" or \"*:*_ore\".").defineList("neverRegrows", List.of(), o -> o instanceof String);
-        b.comment("Growing things. With all of these false, a crater fills with bare earth and nature has to heal the rest by itself.").push("plants");
-        GRASS = b.comment("Short grass and ferns come back.").define("grass", true);
-        TALL_GRASS = b.comment("Tall grass and large ferns come back.").define("tallGrass", true);
-        FLOWERS = b.comment("Flowers, small and tall, wildflowers and petals come back.").define("flowers", true);
-        GRASS_BLOCKS = b.comment("Grass blocks come back as grass blocks. false = they come back as dirt, and the grass spreads over it again by itself.").define("grassBlocks", true);
+        b.comment("Let nature heal: with all of these false, grass blocks come back as dirt, which turns green again from the edges, and small plants stay away.", "All other blocks come back as themselves, whatever is set here.", "Plain Minecraft doesn't bring back plants by itself; replant them or use bone meal. What was broken drops as usual.", "Set them to true and everything comes back exactly as it was.").push("plants");
+        GRASS = b.comment("Short grass and ferns come back.").define("grass", false);
+        TALL_GRASS = b.comment("Tall grass and large ferns come back.").define("tallGrass", false);
+        FLOWERS = b.comment("Flowers, small and tall, wildflowers and petals come back.").define("flowers", false);
+        GRASS_BLOCKS = b.comment("Grass blocks come back as grass blocks. false = dirt comes back in their place.").define("grassBlocks", false);
         b.pop();
         b.pop().push("what_breaks");
         DROPS = b.comment("true = broken blocks drop their items AND grow back. Careful: that makes blocks out of nothing.").define("dropItems", false);

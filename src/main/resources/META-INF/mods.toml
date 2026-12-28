@@ -5,7 +5,7 @@ issueTrackerURL="https://github.com/KatalystCode/Raze-and-Regrow/issues"
 
 [[mods]]
 modId="razeandregrow"
-version="0.4.1"
+version="0.5.0"
 displayName="Raze & Regrow"
 displayURL="https://github.com/KatalystCode/Raze-and-Regrow"
 authors="KatalystCode, made with Claude"

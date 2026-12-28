@@ -12,7 +12,7 @@ For **Minecraft 1.20.1** with **Forge 47** or newer.
 - **Nothing for free:** blocks that regrow don't drop items. What you build in the hole stays.
 - **Your look:** from the bottom up, from the rim inwards, at random or all at once, with a soft glow, sparks or nothing.
 - **Chests are safe.** Or let mobs break them, and choose how they come back: full, empty, or with some of the items missing.
-- **Let nature heal:** grass, tall grass and flowers can stay away, and grass blocks can return as bare dirt that slowly turns green again.
+- **Nature heals by itself:** stone comes back as stone and planks as planks, but where a grass block was, dirt comes back and slowly turns green again from the edges. Want every blade of grass and flower back in its place instead? There are settings for grass, tall grass, flowers and grass blocks.
 
 ## Settings
 
@@ -31,6 +31,7 @@ Skarrier Mobs, Saint's Dragons, Enhanced Hordes with Enhanced Hordes Tweaks. Mos
 ## Good to know
 
 - TNT lit by players or redstone doesn't regrow by default. There is a setting for each.
+- Plants that were blown up drop as usual and don't regrow by default. Plain Minecraft only spreads grass blocks, so flowers need replanting or bone meal.
 - Blocks burnt by spreading fire don't come back.
 - The gamerule `mobGriefing` and other mods that forbid damage go first. Where nothing breaks, nothing regrows.
 
